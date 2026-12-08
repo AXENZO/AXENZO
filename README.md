@@ -4,13 +4,13 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!+👋;Full-Stack+Developer;I+break+things+to+learn+how+to+fix+them;Building+cool+projects+(slowly...+😅)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!+👋;Software+Developer;I+break+things+to+learn+how+to+fix+them;Building+cool+projects+(slowly...+😅)" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AXENZO&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/AXENZO?style=for-the-badge&logo=github&color=36BCF7" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/AXENZO?style=for-the-badge&logo=github&color=7C3AED" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=AXE&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/AXE?style=for-the-badge&logo=github&color=36BCF7" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/AXE?style=for-the-badge&logo=github&color=7C3AED" alt="Stars" />
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 ```js
 const akarsh = {
   location: "Kerala, India 🇮🇳",
-  role: "Full-Stack Developer",
+  role: "Software Developer",
   currentlyBuilding: "projects I swore I'd finish last month 😅",
   currentlyLearning: "how not to over-engineer everything",
   askMeAbout: ["JavaScript", "React", "anything techy"],
